@@ -14,6 +14,6 @@ It’s designed for creative sound exploration and works seamlessly in most majo
 ---
 
 ## Requirements
-- [JUCE framework](https://juce.com/get-juce) installed
+- [JUCE framework](https://juce.com/) installed
 - A C++17 (or newer) compiler
 - Any DAW (ex. FL Studio, Ableton, etc.)
