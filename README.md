@@ -1,0 +1,2 @@
+- to use you must have the juce framework
+- use in any daw that you prefer
